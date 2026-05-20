@@ -1,0 +1,23 @@
+From: IT Support <support@micros0ft-security.com>
+To: employee@company.local
+Subject: Urgent: Password Expiration Notice
+Date: 18 May 2026 09:42:15 +0000
+Reply-To: helpdesk@micros0ft-security.com
+Received: from mail.micros0ft-security.com (203.0.113.77)
+
+Hello,
+
+Your company password is scheduled to expire today.
+
+To avoid losing access to your account, please verify your login details immediately using the secure portal below:
+
+http://micros0ft-security.com/login/verify
+
+Failure to complete this process within 30 minutes may result in temporary account suspension.
+
+Regards,
+IT Support Team
+
+Attachment: password_policy_update.pdf.exe
+
+Flag: flag{micros0ft-security.com}

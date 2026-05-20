@@ -1,0 +1,6 @@
+services:
+  phishing-email-ctf:
+    build: .
+    container_name: phishing-email-ctf
+    stdin_open: true
+    tty: true
