@@ -1,4 +1,9 @@
 # Phishing Email Investigation CTF
+## Project Context
+
+This project was created to demonstrate my ability to design and document beginner-friendly cybersecurity CTF-style challenges.
+
+The focus is on clear scenario design, reproducible setup, investigation flow, learning objectives, and basic security documentation.
 
 ## Overview
 
